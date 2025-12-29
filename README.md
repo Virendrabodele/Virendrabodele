@@ -1,16 +1,19 @@
 # 👋 Hi, I'm Virendra (Virendrabodele)
 
-> Building practical ML & GenAI solutions — from OCR pipelines to chatbots.
+> Building practical ML & GenAI solutions — from OCR pipelines to chatbots, with a product & operations mindset.
 
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/virendrabodele) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Virendrabodele) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/virendrabodele) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/virendrabodele) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:virendra.d@nsbindia.org)
 
 ---
 
 ## 💫 About Me
-- Currently working at **NoBrokerHood**.  
-- Building a new WhatsApp chatbot using **Python** and **n8n**.  
-- Successfully deployed and maintain a PDF→Excel OCR pipeline using **Gemini** and **Python** with ~**99% accuracy**.  
-- Currently learning Python and GenAI tooling: transformers, RAG, LangChain, and applied NLP techniques.
+I'm not from a traditional tech background — I completed my MBA and currently work as an Operations Manager at **NoBrokerHood**. I combine product and operations experience with hands-on engineering to deliver practical ML and automation solutions.
+
+Highlights:
+- Working at NoBrokerHood as Operations Manager.
+- Building a WhatsApp chatbot using **Python** and **n8n**.
+- Successfully deployed and maintain a PDF→Excel OCR pipeline using **Gemini** and **Python** with ~**99% accuracy**.
+- Currently learning and exploring GenAI tools: transformers, RAG, LangChain, and applied NLP techniques.
 
 ---
 
@@ -22,12 +25,12 @@ Key areas: Machine Learning, OCR, GenAI integrations, automation (n8n), producti
 ---
 
 ## ⭐ Featured Projects
-- **WhatsApp Chatbot** — A conversational assistant built with Python and n8n for automated user interactions and workflows.  
-  (In development — happy to add the repo link.)
-- **PDF→Excel OCR Pipeline** — Production OCR service using Gemini + Python that extracts tabular data from PDFs and exports high-quality Excel outputs.  
+- **WhatsApp Chatbot** — Conversational assistant built with Python and n8n for automated user interactions and workflows.  
+  (In development — I can add the repo link if you'd like.)
+- **PDF → Excel OCR Pipeline** — Production OCR service using Gemini + Python that extracts tabular data from PDFs and exports high-quality Excel outputs.  
   Highlight: Maintained at ~99% extraction accuracy in production.
 
-If you want these linked to repositories or demos, share the repo/URL and I’ll add them.
+If you want these linked to repositories or demos, share the repo/URL and I'll add them.
 
 ---
 
@@ -44,18 +47,22 @@ If you want these linked to repositories or demos, share the repo/URL and I’ll
 ---
 
 ## 📫 Reach Me
-- Email: virendra.d@nsbindia.org  
-- LinkedIn: https://linkedin.com/in/virendrabodele  
-- X: https://x.com/virendrabodele
+- Email: [virendra.d@nsbindia.org](mailto:virendra.d@nsbindia.org)  
+- LinkedIn: [virendrabodele](https://linkedin.com/in/virendrabodele)  
+- X: [@virendrabodele](https://x.com/virendrabodele)
 
 ---
 
 ## 🎯 What I’m Learning and Exploring
 - Transformers and foundation models (GenAI)  
 - Retrieval-Augmented Generation (RAG) pipelines  
-- LangChain and other orchestration tools for LLM apps  
+- LangChain and orchestration tools for LLM apps  
 - Practical NLP for production systems
 
 ---
 
-Thanks for stopping by — if you'd like to collaborate or see specific project code/demos, ping me and I’ll share links or add them here.
+Thanks for stopping by — if you'd like me to:
+- Add repo links for the projects,
+- Include a headshot/avatar,
+- Change tone or layout,
+tell me which and I'll update the README.
