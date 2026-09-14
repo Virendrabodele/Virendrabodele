@@ -7,7 +7,7 @@
 ---
 
 ## 💫 About Me
-I'm not from a traditional tech background — I completed my MBA and currently work as an Operations Manager at **NoBrokerHood**. I combine product and operations experience with hands-on engineering to deliver practical ML and automation solutions.
+I'm not from a traditional tech background I completed my MBA and currently work as an Operations Manager at **NoBrokerHood**. I combine product and operations experience with hands-on engineering to deliver practical ML and automation solutions.
 
 Highlights:
 - Working at NoBrokerHood as Operations Manager.
