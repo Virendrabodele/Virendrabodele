@@ -12,7 +12,7 @@ I'm not from a traditional tech background I completed my MBA and currently work
 Highlights:
 - Working at NoBrokerHood as Operations Manager.
 - Building a WhatsApp chatbot using **Python** and **n8n**.
-- Successfully deployed and maintain a PDF→Excel OCR pipeline using **Gemini** and **Python** with ~**99% accuracy**.
+- Successfully deployed and maintain a PDF→Excel OCR pipeline using **Gemini** and **Python** with **99% accuracy**.
 - Currently learning and exploring GenAI tools: transformers, RAG, LangChain, and applied NLP techniques.
 
 ---
