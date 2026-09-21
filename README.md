@@ -61,7 +61,7 @@ If you want these linked to repositories or demos, share the repo/URL and I'll a
 
 ---
 
-Thanks for stopping by — if you'd like me to:
+Thanks for stopping by if you'd like me to:
 - Add repo links for the projects,
 - Include a headshot/avatar,
 - Change tone or layout,
