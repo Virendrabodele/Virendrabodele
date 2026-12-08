@@ -41,7 +41,6 @@ I'm not from a traditional tech background — I'm an **MBA (Bangalore Universit
 - **VatsalaHub Android** — Android app on the CRM backend with billing, inventory, attendance and CRM modules.
 - **SocietyFlow** — Society/apartment management platform: members, billing, invoices, payments, receipts and audit logs, with an offline demo mode.
   `FastAPI` · `SQLAlchemy async` · `Alembic` · `JWT` · `Redis` · `Railway`
-- **Opsuno** *(in development)* — Unified CRM, finance, billing, ERP, workforce and WhatsApp platform for retailers and agency workers.
 
 ### 🤖 GenAI & ML
 - **PDF → Excel OCR Pipeline** — Production extraction service with Gemini + Pinecone knowledge base, deployed on Render; **~99% extraction accuracy**.
