@@ -60,16 +60,47 @@ I'm not from a traditional tech background — I'm an **MBA (Bangalore Universit
 ## 💻 Tech Stack
 
 **Languages & Frameworks**
-<br>
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white) ![Godot](https://img.shields.io/badge/GODOT-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine)
+
+<table><tr>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/python" width="36" height="36" alt="Python" /><br><sub><b>Python</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/javascript" width="36" height="36" alt="JavaScript" /><br><sub><b>JavaScript</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/typescript" width="36" height="36" alt="TypeScript" /><br><sub><b>TypeScript</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/fastapi" width="36" height="36" alt="FastAPI" /><br><sub><b>FastAPI</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/flask" width="36" height="36" alt="Flask" /><br><sub><b>Flask</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/react" width="36" height="36" alt="React" /><br><sub><b>React</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/android" width="36" height="36" alt="Android" /><br><sub><b>Android</b></sub></td>
+</tr></table>
 
 **AI / ML**
-<br>
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=000) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
 
-**Data & Infra**
-<br>
-![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Railway](https://img.shields.io/badge/Railway-131415?style=for-the-badge&logo=railway&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
+<table><tr>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/langchain" width="36" height="36" alt="LangChain" /><br><sub><b>LangChain</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/googlegemini" width="36" height="36" alt="Gemini" /><br><sub><b>Gemini</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/claude" width="36" height="36" alt="Claude" /><br><sub><b>Claude</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/ollama/black/white" width="36" height="36" alt="Ollama" /><br><sub><b>Ollama</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/huggingface" width="36" height="36" alt="Hugging Face" /><br><sub><b>Hugging Face</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/pytorch" width="36" height="36" alt="PyTorch" /><br><sub><b>PyTorch</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/numpy/4DABCF" width="36" height="36" alt="NumPy" /><br><sub><b>NumPy</b></sub></td>
+</tr></table>
+
+**Data & Cloud**
+
+<table><tr>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/postgresql" width="36" height="36" alt="PostgreSQL" /><br><sub><b>PostgreSQL</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/supabase" width="36" height="36" alt="Supabase" /><br><sub><b>Supabase</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/redis" width="36" height="36" alt="Redis" /><br><sub><b>Redis</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/googlecloud" width="36" height="36" alt="Google Cloud" /><br><sub><b>Google Cloud</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/vercel/black/white" width="36" height="36" alt="Vercel" /><br><sub><b>Vercel</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/render/black/white" width="36" height="36" alt="Render" /><br><sub><b>Render</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/railway/black/white" width="36" height="36" alt="Railway" /><br><sub><b>Railway</b></sub></td>
+</tr></table>
+
+**Automation & DevOps**
+
+<table><tr>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/n8n" width="36" height="36" alt="n8n" /><br><sub><b>n8n</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/githubactions" width="36" height="36" alt="GitHub Actions" /><br><sub><b>GitHub Actions</b></sub></td>
+</tr></table>
 
 **Key areas:** GenAI apps · RAG · OCR · Agentic AI · CRM/ERP · GST compliance · Business intelligence · Workflow automation · Production deployment
 
