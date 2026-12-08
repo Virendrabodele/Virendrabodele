@@ -63,8 +63,6 @@ I'm not from a traditional tech background — I'm an **MBA (Bangalore Universit
 
 <table><tr>
 <td align="center" width="96"><img src="https://cdn.simpleicons.org/python" width="36" height="36" alt="Python" /><br><sub><b>Python</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.simpleicons.org/javascript" width="36" height="36" alt="JavaScript" /><br><sub><b>JavaScript</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.simpleicons.org/typescript" width="36" height="36" alt="TypeScript" /><br><sub><b>TypeScript</b></sub></td>
 <td align="center" width="96"><img src="https://cdn.simpleicons.org/fastapi" width="36" height="36" alt="FastAPI" /><br><sub><b>FastAPI</b></sub></td>
 <td align="center" width="96"><img src="https://cdn.simpleicons.org/flask" width="36" height="36" alt="Flask" /><br><sub><b>Flask</b></sub></td>
 <td align="center" width="96"><img src="https://cdn.simpleicons.org/react" width="36" height="36" alt="React" /><br><sub><b>React</b></sub></td>
