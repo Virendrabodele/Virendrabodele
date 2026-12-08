@@ -55,9 +55,6 @@ I'm not from a traditional tech background — I'm an **MBA (Bangalore Universit
 - **WhatsApp Automation** — Flask + Selenium messaging automation.
 - **Job Search Scraper** — Python tool that collects career pages from 64 SaaS and PropTech companies into YAML.
 
-### 🎮 Creative Build
-- **Mumbai Kar** — First-person horror game set in an abandoned Lower Parel textile mill, with Hindi/Marathi dialogue (Godot 4, GDScript).
-
 ---
 
 ## 💻 Tech Stack
